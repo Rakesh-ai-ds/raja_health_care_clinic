@@ -19,11 +19,14 @@ export function Footer() {
 
   const topServices = [
     { path: "/stroke-rehabilitation-salem", label: "Stroke Rehabilitation" },
+    { path: "/back-pain-treatment-salem", label: "Back Pain & Sciatica" },
+    { path: "/neck-pain-cervical-spondylosis-salem", label: "Neck Pain & Cervical Care" },
+    { path: "/spine-mobilization-slip-disc-salem", label: "Spine Mobilization & Slip Disc" },
     { path: "/sports-injury-rehab-salem", label: "Sports Injury Rehabilitation" },
     { path: "/movement-disorders-physiotherapy-salem", label: "Movement Disorders" },
     { path: "/neuromuscular-disorders-rehab-salem", label: "Neuromuscular Disorders" },
-    { path: "/services", label: "Orthopedic Physiotherapy" },
-    { path: "/services", label: "Pain Management" },
+    { path: "/home-visit-physiotherapy-salem", label: "Home Visit Physiotherapy" },
+    { path: "/faq", label: "FAQs" },
   ];
 
   return (

@@ -149,4 +149,140 @@ export const specialtiesBySlug: Record<string, SpecialtyConfig> = {
       },
     ],
   },
+  "back-pain-treatment-salem": {
+    slug: "/back-pain-treatment-salem",
+    metaTitle: "Back Pain & Sciatica Treatment in Salem | Raja Health Care Clinic",
+    metaDescription:
+      "Non-surgical lower back pain, sciatica, and lumbar spondylosis physiotherapy in Salem by Dr. Raja at Arisipalayam & Mullvadi Gate.",
+    badge: "Spine & Pain Relief",
+    h1: "Back Pain & Sciatica Physiotherapy in Salem",
+    intro:
+      "Chronic lower back pain, lumbar spondylosis, and radiating sciatica nerve pain can limit walking, sitting, and sleep. At Raja Health Care Clinic in Salem, Dr. Raja combines manual spine mobilization, targeted decompression exercises, and electrotherapy for lasting relief.",
+    highlights: [
+      "Lower back pain & lumbar spondylosis care",
+      "Sciatica nerve-root pain & leg numbness relief",
+      "Core stabilization & posture correction",
+      "Non-surgical disc & facet joint physiotherapy",
+    ],
+    protocols: [
+      "Postural, neurological & lumbar mobility screening",
+      "Gentle manual therapy and spine mobilization",
+      "IFT / TENS / Ultrasound pain-relief modalities",
+      "Progressive core and back-extensor strengthening",
+    ],
+    faqs: [
+      {
+        question: "Can physiotherapy relieve lower back pain and sciatica without surgery?",
+        answer:
+          "Yes. Most mechanical back pain and sciatica cases respond well to structured spine mobilization, nerve-gliding exercises, and core strengthening.",
+      },
+      {
+        question: "Where can I visit for back pain treatment in Salem?",
+        answer:
+          "Visit our Arisipalayam Head Branch (636009) or Mullvadi Gate Branch (636001). Call +91 76959 91173 to book.",
+      },
+    ],
+  },
+  "neck-pain-cervical-spondylosis-salem": {
+    slug: "/neck-pain-cervical-spondylosis-salem",
+    metaTitle: "Neck Pain & Cervical Spondylosis Physiotherapy in Salem | Raja Health Care",
+    metaDescription:
+      "Expert neck pain, cervical spondylosis, and stiff neck physiotherapy in Salem. Posture correction & manual therapy by Dr. Raja.",
+    badge: "Cervical & Upper Spine",
+    h1: "Neck Pain & Cervical Spondylosis Treatment in Salem",
+    intro:
+      "Desk posture, cervical disc wear, and pinched nerves often cause neck stiffness, headaches, and radiating arm pain. Raja Health Care Clinic in Salem provides safe, evidence-based cervical physiotherapy led by Dr. Raja.",
+    highlights: [
+      "Cervical spondylosis & neck stiffness relief",
+      "Radiating arm/shoulder pain & tingling management",
+      "Cervicogenic headache & upper-trapezius release",
+      "Ergonomic workstation & sleeping posture guidance",
+    ],
+    protocols: [
+      "Cervical range-of-motion and nerve-tension assessment",
+      "Manual cervical mobilization and myofascial release",
+      "Deep neck-flexor and scapular stabilization drills",
+      "Targeted electrotherapy for acute muscle spasm",
+    ],
+    faqs: [
+      {
+        question: "Is neck mobilization safe for cervical spondylosis?",
+        answer:
+          "Yes, when performed after clinical screening by an experienced physiotherapist like Dr. Raja, gentle mobilization relieves stiffness safely.",
+      },
+      {
+        question: "How many sessions are typically needed for neck pain?",
+        answer:
+          "Acute neck stiffness often improves within 5–7 sessions, while chronic cervical spondylosis benefits from a structured 2–3 week program.",
+      },
+    ],
+  },
+  "spine-mobilization-slip-disc-salem": {
+    slug: "/spine-mobilization-slip-disc-salem",
+    metaTitle: "Spine Mobilization & Slip Disc Care in Salem | Raja Health Care Clinic",
+    metaDescription:
+      "Specialized spine mobilization and slip disc (disc prolapse) physiotherapy in Salem. Safe, non-invasive care at Mullvadi Gate & Arisipalayam.",
+    badge: "Spine Mobilization",
+    h1: "Spine Mobilization & Slip Disc Physiotherapy in Salem",
+    intro:
+      "A herniated or bulging disc (slip disc) can cause severe back or neck pain and nerve compression. Raja Health Care Clinic offers controlled spine mobilization, McKenzie-style directional exercises, and core stability training in Salem.",
+    highlights: [
+      "Lumbar & cervical slip disc rehabilitation",
+      "Segmental spine mobilization for stiff joints",
+      "Nerve-root decompression & directional preference therapy",
+      "Long-term spine protection & lifting mechanics",
+    ],
+    protocols: [
+      "MRI / clinical correlation & directional preference testing",
+      "Gentle graded spinal mobilization without forceful cracking",
+      "Pain-modulating electrotherapy and traction support",
+      "Guided return to bending, walking, and daily work",
+    ],
+    faqs: [
+      {
+        question: "Should I bring my MRI report for slip disc treatment?",
+        answer:
+          "Yes, bringing your MRI or X-ray helps Dr. Raja tailor your spinal mobilization and exercise plan safely.",
+      },
+      {
+        question: "Can slip disc pain improve without surgery?",
+        answer:
+          "In many cases, conservative physiotherapy significantly reduces disc-related nerve irritation and restores normal movement.",
+      },
+    ],
+  },
+  "home-visit-physiotherapy-salem": {
+    slug: "/home-visit-physiotherapy-salem",
+    metaTitle: "Home Visit Physiotherapy in Salem | Raja Health Care Clinic",
+    metaDescription:
+      "Book trusted home visit physiotherapy in Salem for stroke recovery, post-surgery rehab, elderly mobility, and severe back pain. Call +91 76959 91173.",
+    badge: "Home Care Across Salem",
+    h1: "Home Visit Physiotherapy in Salem",
+    intro:
+      "For stroke survivors, post-operative patients, senior citizens, or patients in severe pain, traveling to a clinic can be difficult. Raja Health Care Clinic brings clinic-grade physiotherapy directly to your home across Salem.",
+    highlights: [
+      "Post-stroke & paralysis home rehabilitation",
+      "Post-knee/hip replacement & fracture home recovery",
+      "Elderly balance, walking & fall-prevention training",
+      "Coverage across Arisipalayam, Mullvadi Gate, Fairlands, Hasthampatti & Ammapet",
+    ],
+    protocols: [
+      "In-home clinical assessment supervised by Dr. Raja's team",
+      "Portable electrotherapy (IFT / TENS / Ultrasound) when needed",
+      "Bed-mobility, transfer, and assisted walking training",
+      "Family & caregiver education for daily exercises",
+    ],
+    faqs: [
+      {
+        question: "Which areas in Salem do you cover for home visit physiotherapy?",
+        answer:
+          "We cover Arisipalayam, Mullvadi Gate, Four Roads, Fairlands, Hasthampatti, Ammapet, Suramangalam, Gugai, and nearby Salem neighborhoods.",
+      },
+      {
+        question: "How do I book a home visit physiotherapist in Salem?",
+        answer:
+          "Call or WhatsApp +91 76959 91173 to schedule a convenient home-visit slot.",
+      },
+    ],
+  },
 };
