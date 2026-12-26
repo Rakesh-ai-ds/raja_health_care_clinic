@@ -1,4 +1,5 @@
 import { Card, CardContent } from "@/components/ui/card";
+import { SeoHead } from "@/components/SeoHead";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Link } from "wouter";
@@ -22,6 +23,11 @@ export default function Doctor() {
 
   return (
     <div className="min-h-screen pt-16">
+      <SeoHead
+        title="Dr. Raja | Chief Medical Officer – Raja Health Care Clinic Salem"
+        description="Meet Dr. Raja, Chief Medical Officer at Raja Health Care Clinic in Salem, specializing in stroke rehabilitation, sports injuries, movement & neuromuscular disorders."
+        canonicalPath="/doctor"
+      />
       {/* Hero Section */}
       <section className="py-20 md:py-24 bg-gradient-to-br from-accent/30 to-background">
         <div className="max-w-6xl mx-auto px-6 md:px-8">

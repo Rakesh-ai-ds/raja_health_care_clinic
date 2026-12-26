@@ -1,4 +1,5 @@
 import { Card, CardContent } from "@/components/ui/card";
+import { SeoHead } from "@/components/SeoHead";
 import { Heart, Target, Shield, Users, Award, Building2 } from "lucide-react";
 import receptionImage from "@assets/generated_images/Clinic_reception_area_33a4318c.png";
 
@@ -28,6 +29,11 @@ export default function About() {
 
   return (
     <div className="min-h-screen pt-16">
+      <SeoHead
+        title="About Us | Raja Health Care Clinic – Physiotherapy & Neurology in Salem"
+        description="Learn about Raja Health Care Clinic in Salem, our mission, clinical standards, and patient-centered physiotherapy and neurological rehabilitation."
+        canonicalPath="/about"
+      />
       {/* Hero Section */}
       <section className="py-20 md:py-24 bg-gradient-to-br from-accent/30 to-background">
         <div className="max-w-4xl mx-auto px-6 md:px-8 text-center space-y-6">

@@ -1,4 +1,5 @@
 import { Card, CardContent } from "@/components/ui/card";
+import { SeoHead } from "@/components/SeoHead";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
@@ -67,6 +68,11 @@ export default function BookAppointment() {
 
   return (
     <div className="min-h-screen pt-16">
+      <SeoHead
+        title="Book Physiotherapy Appointment in Salem | Raja Health Care Clinic"
+        description="Schedule your physiotherapy or neurological rehabilitation appointment with Dr. Raja at Raja Health Care Clinic in Salem or request a home visit."
+        canonicalPath="/book-appointment"
+      />
       {/* Hero Section */}
       <section className="py-20 md:py-24 bg-gradient-to-br from-accent/30 to-background">
         <div className="max-w-4xl mx-auto px-6 md:px-8 text-center space-y-6">

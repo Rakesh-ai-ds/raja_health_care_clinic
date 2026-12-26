@@ -1,4 +1,5 @@
 import { Card, CardContent } from "@/components/ui/card";
+import { SeoHead } from "@/components/SeoHead";
 import {
   Activity,
   Zap,
@@ -153,6 +154,11 @@ export default function Services() {
 
   return (
     <div className="min-h-screen pt-16">
+      <SeoHead
+        title="Physiotherapy & Neurology Services in Salem | Raja Health Care Clinic"
+        description="Explore orthopaedic physiotherapy, neurological & stroke rehabilitation, sports injury recovery, spine mobilization, and home-visit care in Salem."
+        canonicalPath="/services"
+      />
       {/* Hero Section */}
       <section className="py-20 md:py-24 bg-gradient-to-br from-accent/30 to-background">
         <div className="max-w-4xl mx-auto px-6 md:px-8 text-center space-y-6">

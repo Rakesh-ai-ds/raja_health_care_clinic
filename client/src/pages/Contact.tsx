@@ -1,4 +1,5 @@
 import { Card, CardContent } from "@/components/ui/card";
+import { SeoHead } from "@/components/SeoHead";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
@@ -92,6 +93,11 @@ export default function ContactPage() {
 
   return (
     <div className="min-h-screen pt-16">
+      <SeoHead
+        title="Contact Raja Health Care Clinic Salem | Arisipalayam & Mullvadi Gate"
+        description="Contact Raja Health Care Clinic in Salem. Call or WhatsApp +91 76959 91173. Open Mon–Sun 9:00 AM – 9:00 PM at Arisipalayam (4 Roads) & Mullvadi Gate."
+        canonicalPath="/contact"
+      />
       {/* Hero Section */}
       <section className="py-20 md:py-24 bg-gradient-to-br from-accent/30 to-background">
         <div className="max-w-4xl mx-auto px-6 md:px-8 text-center space-y-6">

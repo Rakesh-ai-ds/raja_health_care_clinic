@@ -24,6 +24,7 @@ import {
 import logoImage from "@/assets/logo.jpg";
 import doctorImage from "@/assets/doctor.jpg";
 import { FaqSection } from "@/components/FaqSection";
+import { SeoHead } from "@/components/SeoHead";
 import { clinicFaqs } from "@/data/clinicFaqs";
 
 export default function Home() {
@@ -142,6 +143,11 @@ export default function Home() {
 
   return (
     <div className="min-h-screen">
+      <SeoHead
+        title="Raja Health Care Clinic Salem | Dr. Raja – Neurology & Physiotherapy"
+        description="Led by Dr. Raja (Chief Medical Officer, 5+ yrs experience), Raja Health Care Clinic in Salem specializes in stroke rehab, sports injuries, movement & neuromuscular disorders."
+        canonicalPath="/"
+      />
       {/* Hero Section */}
       <section className="min-h-[500px] flex items-center bg-gradient-to-br from-accent/30 to-background pt-24 pb-12">
         <div className="max-w-7xl mx-auto px-6 md:px-8 text-center">
