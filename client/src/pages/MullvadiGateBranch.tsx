@@ -10,7 +10,7 @@ const mullvadiSchema = {
   "@context": "https://schema.org",
   "@type": "MedicalClinic",
   name: "Raja Health Care Clinic - Mullvadi Gate",
-  url: "https://rajahealthcareclinic.com/physiotherapy-mullvadi-gate-salem",
+  url: "https://www.rajahealthcareclinic.com/physiotherapy-mullvadi-gate-salem",
   telephone: "+917695991173",
   openingHours: "Mo-Su 09:00-21:00",
   medicalSpecialty: ["Physiotherapy", "Neurology"],

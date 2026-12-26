@@ -1,7 +1,7 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://rajahealthcareclinic.com/sitemap.xml
+Sitemap: https://www.rajahealthcareclinic.com/sitemap.xml
 
 User-agent: Googlebot
 Allow: /

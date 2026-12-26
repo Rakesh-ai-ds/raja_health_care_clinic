@@ -21,7 +21,7 @@ export default function SpecialtyLanding({ slugKey }: SpecialtyLandingProps) {
     "@type": "MedicalTherapy",
     name: data.h1,
     description: data.metaDescription,
-    url: `https://rajahealthcareclinic.com${data.slug}`,
+    url: `https://www.rajahealthcareclinic.com${data.slug}`,
     relevantSpecialty: {
       "@type": "MedicalSpecialty",
       name: "Physiotherapy",
@@ -29,7 +29,7 @@ export default function SpecialtyLanding({ slugKey }: SpecialtyLandingProps) {
     provider: {
       "@type": "MedicalClinic",
       name: "Raja Health Care Clinic",
-      url: "https://rajahealthcareclinic.com/",
+      url: "https://www.rajahealthcareclinic.com/",
       telephone: "+917695991173",
     },
   };

@@ -10,7 +10,7 @@ const arisipalayamSchema = {
   "@context": "https://schema.org",
   "@type": "MedicalClinic",
   name: "Raja Health Care Clinic - Arisipalayam",
-  url: "https://rajahealthcareclinic.com/physiotherapy-arisipalayam-salem",
+  url: "https://www.rajahealthcareclinic.com/physiotherapy-arisipalayam-salem",
   telephone: "+917695991173",
   openingHours: "Mo-Su 09:00-21:00",
   medicalSpecialty: ["Physiotherapy", "Neurology"],

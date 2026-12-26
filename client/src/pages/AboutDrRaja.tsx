@@ -8,7 +8,7 @@ import { SeoHead } from "@/components/SeoHead";
 const physicianSchema = {
   "@context": "https://schema.org",
   "@type": "Physician",
-  "@id": "https://rajahealthcareclinic.com/#dr-raja",
+  "@id": "https://www.rajahealthcareclinic.com/#dr-raja",
   name: "Dr. Raja",
   jobTitle: "Chief Medical Officer & Clinical Director",
   medicalSpecialty: ["Physiotherapy", "Neurology"],
@@ -25,7 +25,7 @@ const physicianSchema = {
   worksFor: {
     "@type": "MedicalClinic",
     name: "Raja Health Care Clinic",
-    url: "https://rajahealthcareclinic.com/",
+    url: "https://www.rajahealthcareclinic.com/",
     telephone: "+917695991173",
   },
 };

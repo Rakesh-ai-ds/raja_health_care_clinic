@@ -7,7 +7,7 @@ interface SeoHeadProps {
   schema?: Record<string, unknown>;
 }
 
-const BASE_URL = "https://rajahealthcareclinic.com";
+const BASE_URL = "https://www.rajahealthcareclinic.com";
 
 export function SeoHead({ title, description, canonicalPath = "/", schema }: SeoHeadProps) {
   useEffect(() => {
