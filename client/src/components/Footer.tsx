@@ -8,19 +8,22 @@ export function Footer() {
   const quickLinks = [
     { path: "/", label: "Home" },
     { path: "/about", label: "About Us" },
+    { path: "/about-dr-raja", label: "About Dr. Raja" },
     { path: "/services", label: "Services" },
     { path: "/doctor", label: "Our Doctor" },
     { path: "/contact", label: "Contact" },
     { path: "/book-appointment", label: "Book Appointment" },
+    { path: "/physiotherapy-arisipalayam-salem", label: "Arisipalayam Branch" },
+    { path: "/physiotherapy-mullvadi-gate-salem", label: "Mullvadi Gate Branch" },
   ];
 
   const topServices = [
-    "Orthopedic Physiotherapy",
-    "Neurological Physiotherapy",
-    "Cardio pulmonary rehabilitation",
-    "Sports Injury Rehabilitation",
-    "Women's Health",
-    "Pain Management",
+    { path: "/stroke-rehabilitation-salem", label: "Stroke Rehabilitation" },
+    { path: "/sports-injury-rehab-salem", label: "Sports Injury Rehabilitation" },
+    { path: "/movement-disorders-physiotherapy-salem", label: "Movement Disorders" },
+    { path: "/neuromuscular-disorders-rehab-salem", label: "Neuromuscular Disorders" },
+    { path: "/services", label: "Orthopedic Physiotherapy" },
+    { path: "/services", label: "Pain Management" },
   ];
 
   return (
@@ -62,10 +65,10 @@ export function Footer() {
             <h3 className="font-semibold text-base">Our Services</h3>
             <ul className="space-y-2">
               {topServices.map((service) => (
-                <li key={service}>
-                  <Link href="/services" data-testid={`link-footer-service-${service.toLowerCase().replace(/\s+/g, '-')}`}>
+                <li key={service.label}>
+                  <Link href={service.path} data-testid={`link-footer-service-${service.label.toLowerCase().replace(/\s+/g, '-')}`}>
                     <span className="text-sm text-muted-foreground hover:text-primary transition-colors cursor-pointer">
-                      {service}
+                      {service.label}
                     </span>
                   </Link>
                 </li>

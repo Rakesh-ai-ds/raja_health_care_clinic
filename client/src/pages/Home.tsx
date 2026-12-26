@@ -23,6 +23,8 @@ import {
 } from "lucide-react";
 import logoImage from "@/assets/logo.jpg";
 import doctorImage from "@/assets/doctor.jpg";
+import { FaqSection } from "@/components/FaqSection";
+import { clinicFaqs } from "@/data/clinicFaqs";
 
 export default function Home() {
   const stats = [
@@ -543,6 +545,9 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* FAQ Section with FAQPage JSON-LD */}
+      <FaqSection faqs={clinicFaqs} />
 
       {/* Final CTA */}
       <section className="py-20 md:py-32 bg-gradient-to-br from-primary/5 to-accent/20">

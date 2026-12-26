@@ -11,6 +11,10 @@ import Services from "@/pages/Services";
 import Doctor from "@/pages/Doctor";
 import Contact from "@/pages/Contact";
 import BookAppointment from "@/pages/BookAppointment";
+import AboutDrRaja from "@/pages/AboutDrRaja";
+import MullvadiGateBranch from "@/pages/MullvadiGateBranch";
+import ArisipalayamBranch from "@/pages/ArisipalayamBranch";
+import SpecialtyLanding from "@/pages/SpecialtyLanding";
 import NotFound from "@/pages/not-found";
 import { ThemeInitializer } from "@/components/ThemeInitializer";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
@@ -24,6 +28,21 @@ function Router() {
       <Route path="/doctor" component={Doctor} />
       <Route path="/contact" component={Contact} />
       <Route path="/book-appointment" component={BookAppointment} />
+      <Route path="/about-dr-raja" component={AboutDrRaja} />
+      <Route path="/physiotherapy-mullvadi-gate-salem" component={MullvadiGateBranch} />
+      <Route path="/physiotherapy-arisipalayam-salem" component={ArisipalayamBranch} />
+      <Route path="/stroke-rehabilitation-salem">
+        {() => <SpecialtyLanding slugKey="stroke-rehabilitation-salem" />}
+      </Route>
+      <Route path="/sports-injury-rehab-salem">
+        {() => <SpecialtyLanding slugKey="sports-injury-rehab-salem" />}
+      </Route>
+      <Route path="/movement-disorders-physiotherapy-salem">
+        {() => <SpecialtyLanding slugKey="movement-disorders-physiotherapy-salem" />}
+      </Route>
+      <Route path="/neuromuscular-disorders-rehab-salem">
+        {() => <SpecialtyLanding slugKey="neuromuscular-disorders-rehab-salem" />}
+      </Route>
       <Route component={NotFound} />
     </Switch>
   );
